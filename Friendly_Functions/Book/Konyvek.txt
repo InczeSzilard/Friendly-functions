@@ -1,0 +1,7 @@
+6
+Jokai Mor;Az arany ember;978-963-11-0001-1;45.5
+Petofi Sandor;Janos vitez;978-963-11-0002-2;30
+Jokai Mor;A koszivu ember fiai;978-963-11-0003-3;52
+Moricz Zsigmond;Legy jo mindhalalig;978-963-11-0004-4;39.9
+Jokai Mor;Egy magyar nabob;978-963-11-0005-5;48
+Arany Janos;Toldi;978-963-11-0006-6;25
